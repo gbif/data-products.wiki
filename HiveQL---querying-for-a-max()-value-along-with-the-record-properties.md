@@ -7,7 +7,7 @@ In PostgreSQL it is fairly straight forward to write a query that returns the ma
 `(SELECT max(crawlid) as mx FROM occurrence WHERE datasetkey = nnnn) = crawlid`  
 `AND datasetkey = nnnn GROUP BY crawlid`  
 
-In HiveQL this kind of simple query is not an option yet. The issue is that aggregate functions like max() need to be wrapped in the WHERE conditional. Here is an example:
+In HiveQL this kind of simple query is not an option yet. The issue is that aggregate functions like max() need to be wrapped in the WHERE conditional. Here is a version of the above query for HiveQL that will work:
 
 `SELECT crawlid, ct FROM`  
 `(SELECT crawlid, count(*) as ct FROM occurrence WHERE datasetkey = nnnn GROUP BY crawlid)t1`  
