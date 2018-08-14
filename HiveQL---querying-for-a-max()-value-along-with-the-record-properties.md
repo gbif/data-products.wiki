@@ -1,4 +1,4 @@
-# Getting max() to work with HiveQL
+## Getting max() to work with HiveQL
 This subject came up during the research into how to determine if the last XML crawl (BioCASE, DiGIR, TAPIR) has the completeness necessary to be pronounced successful. A successful crawl allows GBIF to delete those records with older crawl IDs.  
 
 In PostgreSQL it is fairly straight forward to write a query that returns the max result of a value along with the other properties of that record - for the whole table _excluding_ all records not having the max total value.
