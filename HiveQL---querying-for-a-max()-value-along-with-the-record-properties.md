@@ -10,5 +10,5 @@ In PostgreSQL it is fairly straight forward to write a query that returns the ma
 In HiveQL this kind of simple query is not an option yet. The issue is that aggregate functions like max() need to be wrapped in the WHERE conditional. Here is an example:
 
 `SELECT crawlid, ct FROM`  
-`(SELECT crawlid, count(*) as ct FROM occurrence GROUP BY crawlid)t1 WHERE EXISTS (SELECT 1 FROM`  
-`(SELECT max(crawlid) as mx FROM occurrence)b WHERE b.mx = t1.crawlid)`
+`(SELECT crawlid, count(*) as ct FROM occurrence WHERE datasetkey = nnnn GROUP BY crawlid)t1 WHERE EXISTS (SELECT 1 FROM`  
+`(SELECT max(crawlid) as mx FROM occurrence WHERE datasetkey = nnnn)b WHERE b.mx = t1.crawlid) `
