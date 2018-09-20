@@ -24,6 +24,8 @@ Perhaps, some tools could help generating reliable metadata from the data conten
 
 Publishers do not always have the time or resource to provide rich and complete metadata. That is why we need to provide them with guidelines and quality metrics. Here are the proposed quality requirements (subject to change). For each of these categories, I suggest a labelling/scoring system as well.
 
+The visual representation of this scoring system can be found for BID datasets and for a more random sample of dataset in this repository.
+
 #### 1) Who? - Contact information
 
 Who can answer questions about this datasets? Who can modify this dataset?
@@ -59,6 +61,10 @@ So far, I can see three existing possibilities:
 * a paragraph in the Project Data category
 * the "purpose" paragraph in the Additional metadata category (although it might have to be made more visible).
 
+Right now I chose the following:
+* **Incomplete** : no purpose paragraph
+* **good** : purpose paragraph
+
 #### 4) When? - Temporal coverage
 
 This category could also be inferred from the data content.
@@ -67,7 +73,7 @@ This category should be mandatory for occurrence and sampling events. However, c
 
 So for occurrence and sampling-event datasets:
 * **Incomplete** : no time coverage
-* ** good** : one date
+* **good** : one date
 
 #### 5) Where? - Geographic Coverage
 
