@@ -4,6 +4,8 @@ Over all the quality of the metadata is highly variable and depends on the type 
 However, a number of metadata fields are mandatory (see for example the [metadata requirements for occurrence datasets](https://www.gbif.org/data-quality-requirements-occurrences)).
 In the next few paragraphs, we will focus mostly on the detail of the "description" field.
 
+For more detail on the metadata terms and content, see our wiki page: [GBIF Metadata Profile – How-to Guide](https://github.com/gbif/ipt/wiki/GMPHowToGuide)
+
 ## Dataset Description
 
 The main purpose of this field would be to answer the questions:
