@@ -15,4 +15,4 @@ In HiveQL this kind of simple query is not an option yet. The issue is that aggr
 `WHERE EXISTS (SELECT 1 FROM`  
 `(SELECT max(crawlid) as mx FROM occurrence WHERE datasetkey = nnnn)b WHERE b.mx = t1.crawlid) `
 
-Here we have three sub-queries (actually four if we are pedantic) instead of the two in the PostgreSQL example.
+Here we have two sub-queries (actually three if we are pedantic) instead of just one in the PostgreSQL example.
