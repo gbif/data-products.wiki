@@ -1,4 +1,4 @@
-# Updating something publisher wide 
+# Large Scale Updating 
 ### Motivation
 Once you need to make changes on more than a handful of registry entities, you will be looking towards using SQL with a minimum of hand cranked input.  
 Take the case of the a Japanese publisher that needed all their 200+ dataset endpoints updated due to a server move.
@@ -6,8 +6,8 @@ Take the case of the a Japanese publisher that needed all their 200+ dataset end
 Sometimes one will see this type of rather creative multiple row UPDATE statement: 
  
 `UPDATE endpoint AS ep SET url = c.url`  
-` FROM (values `  
- `(62157,'http://science-net.kahaku.go.jp/ipt2/archive.do?r=snet-1022-113'),`    
+`FROM (values `  
+`(62157,'http://science-net.kahaku.go.jp/ipt2/archive.do?r=snet-1022-113'),`    
 `(45887,'http://science-net.kahaku.go.jp/ipt2/archive.do?r=snet-1058-101'),`    
 `(45901,'http://science-net.kahaku.go.jp/ipt2/archive.do?r=snet-1022-111'),`   
 `(45912,'http://science-net.kahaku.go.jp/ipt2/archive.do?r=snet-1134-104'),`   
