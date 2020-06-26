@@ -10,6 +10,10 @@ I spoke with Federico about what their team would like to see and what he finds 
 
 According to Fede there is nothing seriously wrong about the way we use tags so far. The most pressing issues are:  
 1. The namespace format which should just be ‘gbif.org’. Username is redundant since it is automatically logged.  
-2. No white spaces in the ‘name’ fielda.Fede recommended that we move to single name camelCase
+2. No white spaces in the ‘name’ field  
+
+    a. Fede recommended that we move to single name camelCase
 3. Underscore is also discouraged since the informatics team sees names with underscore as table names. It is a cultural issue.
 4. Single values are fine. Multiple values should be in a JSON array/dictionary structure
+
+Tim Robertson commented in a skype thread that simply single tags would be preferable.
