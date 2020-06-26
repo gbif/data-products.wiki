@@ -16,4 +16,4 @@ According to Fede there is nothing seriously wrong about the way we use tags so 
 3. Underscore is also discouraged since the informatics team sees names with underscore as table names. It is a cultural issue.
 4. Single values are fine. Multiple values should be in a JSON array/dictionary structure
 
-Tim Robertson commented in a skype thread that simply single tags would be preferable.
+Tim Robertson commented in a skype thread that simply single tags might be preferable.
