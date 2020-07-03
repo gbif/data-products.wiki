@@ -1,4 +1,3 @@
-## Data Gaps
 A data gap is an area either geographic or taxonomic in which the GBIF network is missing data.
 
 https://docs.gbif.org/2020-work-programme/en/#_activity_3a_identify_priority_gaps_2
