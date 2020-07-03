@@ -27,7 +27,8 @@ Approaches to identifying what is missing:
 * IUCN range maps
 * Species Distribution Modeling
 * ES50
-* Several data blog posts have been written about data gaps using these approaches.
+
+Several data blog posts have been written about data gaps using these approaches.
 
 * https://data-blog.gbif.org/post/hunger-mapping/
 * https://data-blog.gbif.org/post/gbif-checklist-datasets-and-data-gaps/
