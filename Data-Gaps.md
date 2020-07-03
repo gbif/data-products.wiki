@@ -21,13 +21,13 @@ It is very difficult to known what occurs in a region without knowing what occur
 
 Approaches to identifying what is missing:
 
-Neighboring countries/regions
-Comparing similar countries/regions
-Checklists
-IUCN range maps
-Species Distribution Modeling
-ES50
-Several data blog posts have been written about data gaps using these approaches.
+-Neighboring countries/regions
+-Comparing similar countries/regions
+-Checklists
+-IUCN range maps
+-Species Distribution Modeling
+-ES50
+-Several data blog posts have been written about data gaps using these approaches.
 
 https://data-blog.gbif.org/post/hunger-mapping/
 https://data-blog.gbif.org/post/gbif-checklist-datasets-and-data-gaps/
