@@ -21,20 +21,21 @@ It is very difficult to known what occurs in a region without knowing what occur
 
 Approaches to identifying what is missing:
 
--Neighboring countries/regions
--Comparing similar countries/regions
--Checklists
--IUCN range maps
--Species Distribution Modeling
--ES50
--Several data blog posts have been written about data gaps using these approaches.
+* Neighboring countries/regions
+* Comparing similar countries/regions
+* Checklists
+* IUCN range maps
+* Species Distribution Modeling
+* ES50
+* Several data blog posts have been written about data gaps using these approaches.
 
-https://data-blog.gbif.org/post/hunger-mapping/
-https://data-blog.gbif.org/post/gbif-checklist-datasets-and-data-gaps/
-https://data-blog.gbif.org/post/exploring-es50-for-gbif/
-https://data-blog.gbif.org/post/gbif-regional-statistics-2020/
-Are nodes really deciding to prioritize one project over another?
-Is data publishing on GBIF driven by what is missing? Or is it driven by what is easiest? I am not a data publisher so it is hard for me to know what
+* https://data-blog.gbif.org/post/hunger-mapping/
+* https://data-blog.gbif.org/post/gbif-checklist-datasets-and-data-gaps/
+* https://data-blog.gbif.org/post/exploring-es50-for-gbif/
+* https://data-blog.gbif.org/post/gbif-regional-statistics-2020/
+
+## Are nodes really deciding to prioritize one project over another?
+Is data publishing on GBIF driven by what is missing? Or is it driven by what is easiest? I am not a data publisher so it is hard for me to know how publishing actually works. 
 
 ## Future directions
 GBIF should probably invest efforts into discussing the scope of what type of reporting should be done into the data gaps issue.
