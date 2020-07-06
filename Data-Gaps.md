@@ -5,7 +5,7 @@ https://docs.gbif.org/2020-work-programme/en/#_activity_3a_identify_priority_gap
 ## Background
 GBIF participant nodes are often looking for guidance about what data is needed or information about how to prioritize data publishing to GBIF. This is a difficult question for GBIF to answer. GBIF largely aggregates data about what is known about a region or taxonomic group.
 
-What is unknown is unknown.
+> What is unknown is unknown.
 
 ## Definitional shortcomings (the scoping-issue)
 One person's gap is not another person's gap. Missing data from a genus of reptiles might seem like a very big gap for someone who researches reptiles, but having no occurrences from an entire family of diptera might not seem like a big gap. So priorities and gaps are subjective. This makes guidance on how to fill gaps difficult from a neutral perspective.
