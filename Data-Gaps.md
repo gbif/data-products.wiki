@@ -27,6 +27,7 @@ Approaches to identifying what is missing:
 * IUCN range maps
 * Species Distribution Modeling
 * ES50
+* distribution extenstion
 
 Several data blog posts have been written about data gaps using these approaches.
 
