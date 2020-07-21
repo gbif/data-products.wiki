@@ -28,6 +28,7 @@ Approaches to identifying what is missing:
 * Species Distribution Modeling
 * ES50
 * distribution extenstion
+* taxonomic surrogates (plants, mammals, birds) distributions to identify shortfalls
 
 Several data blog posts have been written about data gaps using these approaches.
 
