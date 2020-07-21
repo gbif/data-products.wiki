@@ -42,3 +42,4 @@ Is data publishing on GBIF driven by what is missing? Or is it driven by what is
 ## Future directions
 GBIF should probably invest efforts into discussing the scope of what type of reporting should be done into the data gaps issue.
 
+https://www.nature.com/articles/s41598-019-42881-9
