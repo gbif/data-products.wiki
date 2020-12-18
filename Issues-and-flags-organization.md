@@ -57,7 +57,8 @@ AMBIGUOUS_COLLECTION<br>
 AMBIGUOUS_INSTITUTION<br> 
 OCCURRENCE_STATUS_INFERRED_FROM_BASIS_OF_RECORD<br>
 
-The **downloads report** is a **user** oriented area, so only issues that concern users should appear there. The **search filter** is also a **user** oriented area, so only issues that concern **users** should appear there.  
+The **downloads report** is a **user** oriented area, so only issues that concern users should appear there.<br> 
+The **search filter** is also a **user** oriented area, so only issues that concern **users** should appear there.  
 
 The download **yellow pills** imply to users that there might be something to do about the issues, when often nothing can be done. **Search** and **downloads** are mostly user oriented, while the validator was built for **publishers**. Most things that are interesting to flag for **publishers** and not interesting for **users**.  
 
