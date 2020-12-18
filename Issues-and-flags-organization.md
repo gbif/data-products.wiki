@@ -39,6 +39,7 @@ isOutlier<br>
 isCentroid<br>
 isZooOrHerbaria<br>
 isInOcean<br>
+isGriddedDatasets<br>
 
 Every other issue not listed above is more **publisher** oriented. 
 
