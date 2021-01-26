@@ -27,6 +27,7 @@ Perhaps, some tools could help generating reliable metadata from the data conten
 Publishers do not always have the time or resource to provide rich and complete metadata. That is why we need to provide them with guidelines and quality metrics. Here are the proposed quality requirements (subject to change). For each of these categories, I suggest a labelling/scoring system as well.
 
 The visual representation of this scoring system can be found [for BID datasets](https://github.com/gbif/data-products/blob/master/metadata/baseline_metrics_metadata_BID_datasets.ipynb) and [for a more random sample of datasets](https://github.com/gbif/data-products/blob/master/metadata/baseline_metrics_metadata_all_dataset_NO_plazi_geotag_pangea.ipynb) in this repository.
+[Here](https://github.com/gbif/data-products/blob/master/metadata/metadata_quality_dataset_no_password.ipynb) is the script used to generate some Node metrics.
 Right now, all of the categories are represented. Later on, one might choose to display only "mandatory" or "filled" categories. For example, one might not need to document why a herbarium dataset was created.
 
 #### 1) Who? - Contact information
